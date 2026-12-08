@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            perspective: 500px;
+            margin: 50px;
+        }
+        .box{
+            width: 150px;
+            height: 100px;
+            background-color: teal;
+            color: antiquewhite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 1s;
+        }
+        .box:hover{
+            transform: rotateY(45deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>

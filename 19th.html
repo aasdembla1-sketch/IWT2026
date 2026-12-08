@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grad5{
+            height: 200px;
+            background-color: red; /*for browsers that do not support gradients*/
+            background-image: repeating-linear-gradient(-45deg,red 0px,red 10px, yellow 10px,yellow 20px);
+           }
+        #grad6{
+            height: 150px;
+            width:350px;
+            background-color: red; /*for browsers that do not support gradients*/
+            /* background-image: radial-gradient(circle,red 2%,yellow 10%,green 50%); by default the shape of gradient is ellipse */
+            background-image: radial-gradient(closest-side at 70% 60%,red 2%,yellow 10%,green 50%);
+           }
+        #grad7{
+            height: 200px;
+            width: 200px;
+            background-color: red; /*for browsers that do not support gradients*/
+            background-image: conic-gradient(red 0deg,red 90deg,yellow 90deg,yellow 180deg,green 180deg,green 270deg,blue 270deg);
+            border-radius: 50%;
+           }   
+       
+    </style>
+</head>
+<body>
+    <div id="grad5"></div><br><br>
+    <div id="grad6"></div><br><br>
+    <div id="grad7"></div><br><br> 
+</body>
+</html>
+
